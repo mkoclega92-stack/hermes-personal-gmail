@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Polityka prywatności — Hermes Personal Gmail</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><nav aria-label="Dokumentacja"><a href="./">Strona główna</a><a aria-current="page" href="privacy.html">Polityka prywatności</a><a href="terms.html">Warunki korzystania</a></nav></header>
+<main id="main">
+<p class="eyebrow">Hermes Personal Gmail</p><h1>Polityka prywatności</h1>
+<p>Ostatnia aktualizacja: <time datetime="2026-11-26">26 listopada 2026 r.</time> Aplikację obsługuje właściciel prywatnej instancji, który jest jej jedynym użytkownikiem.</p>
+<h2>Dane Google i powód dostępu</h2>
+<p>Właściciel udziela dostępu do własnej skrzynki przez Google OAuth. Aplikacja nie otrzymuje jego hasła do Google. W zależności od funkcji Gmail API udostępnia identyfikatory wiadomości i wątków, etykiety, nagłówki (np. nadawcę, temat i datę), treść oraz metadane lub pliki załączników wskazanych przez właściciela. Dane służą do wyszukiwania i odczytu poczty, proponowania kategorii, tworzenia raportów, sporządzania streszczeń i zapisywania szkiców na żądanie. Zakres <code>gmail.modify</code> technicznie pozwala modyfikować pocztę, w tym wysyłać wiadomości; automatyczne modyfikacje poczty i wysyłka z Telegrama nie są włączone.</p>
+<p>Monitor nowych wiadomości korzysta z metadanych, nie wykonuje masowego skanowania starszej korespondencji i nie uruchamia modelu AI. Osobna integracja Google Calendar i Google Tasks odczytuje wpisy potrzebne do sprawdzenia duplikatów. Termin, tytuł, opis lub odniesienie do wiadomości mogą zostać zapisane na koncie Google właściciela wyłącznie w ramach oddzielnie zatwierdzonej operacji.</p>
+<h2>Streszczenia i AI</h2>
+<p>Podstawowe streszczenia powstają na serwerze przez wybór fragmentów wskazanych wiadomości, bez wywołania modelu przez narzędzie Gmail. Gdy właściciel prosi Hermesa o analizę lub streszczenie w rozmowie, potrzebne dane — np. fragment wiadomości, jej temat albo treść wybranego załącznika — mogą wejść do kontekstu tej rozmowy i zostać przekazane dostawcy modelu skonfigurowanemu w prywatnym profilu (obecnie OpenAI). Aplikacja nie udostępnia poczty dostawcom w celu trenowania ogólnych modeli AI. Historia rozmowy i przetwarzanie po stronie dostawcy zależą od ustawień profilu i warunków jego konta; aplikacja nie obiecuje zerowej retencji po stronie dostawcy.</p>
+<h2>Telegram i inni odbiorcy</h2>
+<p>Bot korzysta z Telegrama, aby wysyłać podstawowe alerty i raporty do jednego uprawnionego czatu prywatnego. Automatyczne alerty nie zawierają treści wiadomości ani załączników. Jeśli właściciel poprosi Hermesa w Telegramie o odczyt, odpowiedź może zawierać wskazane dane pocztowe. Treść czatu jest przetwarzana przez Telegram zgodnie z jego <a href="https://telegram.org/privacy">polityką prywatności</a>; rozmowa z botem nie jest szyfrowana od końca do końca. Dane nie są sprzedawane, wykorzystywane do reklam ani udostępniane publicznie. Usługi Google, Telegram i dostawca modelu przetwarzają dane potrzebne do wykonania opisanych funkcji.</p>
+<h2>Przechowywanie i usunięcie danych</h2>
+<p>Prywatny serwer przechowuje poświadczenia OAuth w plikach o ograniczonym dostępie. Lokalna baza zawiera m.in. identyfikatory, tematy, wyniki klasyfikacji i stan dostarczania raportów. Pamięć podręczna wyboru fragmentów używa skrótów i pozycji, a nie kopii treści; wykorzystuje siedmiodniowy okres ważności wpisu. Dane mogą też pozostać w historii sesji, zapisanych szkicach, kopiach zapasowych lub pobranych na żądanie plikach kwarantanny. Nie ma jednego automatycznego terminu usuwania wszystkich tych danych.</p>
+<p>Właściciel może cofnąć zgodę w <a href="https://myaccount.google.com/connections">ustawieniach połączeń konta Google</a>, wyłączyć monitor i usunąć lokalne pliki, bazy, kopie oraz historię czatu. Cofnięcie zgody nie usuwa wcześniej zapisanych danych. Wpisy Google i wiadomości Telegram usuwa się oddzielnie w odpowiedniej usłudze.</p>
+<h2>Publiczna dokumentacja i ograniczone użycie</h2>
+<p>Ta strona nie zawiera analityki, formularzy ani własnych plików cookie. GitHub Pages może rejestrować adres IP odwiedzających na potrzeby bezpieczeństwa; zobacz <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">politykę prywatności GitHuba</a>.</p>
+<p>Dane uzyskane przez Google Workspace API są wykorzystywane zgodnie z <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, w tym z wymaganiami Limited Use.</p>
+<p>W sprawach prywatności skontaktuj się z właścicielem przez adres wsparcia podany na ekranie zgody OAuth. Nie publikuj danych pocztowych ani sekretów w publicznych zgłoszeniach.</p>
+</main>
+<footer><a href="./">Strona główna</a> · <a href="terms.html">Warunki korzystania</a></footer>
+</body></html>
